@@ -4,10 +4,10 @@
 
 ### EST303 · Programas del semestre
 
-![C++](https://img.shields.io/badge/C%2B%2B-17-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![PSeInt](https://img.shields.io/badge/PSeInt-DFD-6B7280?style=for-the-badge)
-![Programas](https://img.shields.io/badge/Programas-185-F59E0B?style=for-the-badge)
+![C++](https://img.shields.io/badge/-C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+![Python](https://img.shields.io/badge/-Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![PSeInt](https://img.shields.io/badge/-PSeInt-6B7280?style=for-the-badge)
+![DFD](https://img.shields.io/badge/-DFD-6B7280?style=for-the-badge)
 
 </div>
 
