@@ -4,6 +4,12 @@
 
 ### EST303 · Programas del semestre
 
+**Katerine Angela Baldarrago Ccoarite**
+
+Universidad Nacional del Altiplano · Facultad de Ingeniería Estadística e Informática
+
+Escuela Profesional de Ingeniería Estadística e Informática
+
 ![C++](https://img.shields.io/badge/-C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
 ![Python](https://img.shields.io/badge/-Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![PSeInt](https://img.shields.io/badge/-PSeInt-6B7280?style=for-the-badge)
@@ -19,6 +25,25 @@
 |---|---|
 | 📚 **Curso** | EST303 · Lenguajes de Programación I |
 | 🗓️ **Año** | 2026 |
+| 👤 **Estudiante** | Baldarrago Ccoarite, Katerine Angela |
+| 🆔 **Código** | 255952 |
+| 🎓 **Semestre** | 3er semestre |
+| 👥 **Grupo** | A |
+| 🏛️ **Universidad** | Universidad Nacional del Altiplano |
+| 🏫 **Facultad** | Ingeniería Estadística e Informática |
+| 📖 **Escuela Profesional** | Ingeniería Estadística e Informática |
+| 🧩 **Unidades** | 2 |
+| 🛠️ **Herramientas** | C++, Python, PSeInt y DFD |
+| 🔢 **Carpetas de ejercicios** | 125 (96 en C++, 12 en Python, 9 en PSeInt, 8 en DFD) |
+
+Este repositorio reúne los ejercicios del curso, desde el diseño de algoritmos con diagramas de flujo y pseudocódigo hasta la programación modular, la recursividad y el manejo de archivos.
+
+## 🧠 Lo que se practica
+
+- Diseñar algoritmos en DFD y PSeInt.
+- Usar condicionales, ciclos, arreglos y matrices en C++.
+- Dividir programas en funciones y aplicar recursividad.
+- Ordenar y buscar datos, procesar cadenas y trabajar con archivos de texto.
 
 ## 🎯 Contenido
 
